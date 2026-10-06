@@ -1,0 +1,15 @@
+class,feature,mean_abs_shap
+GPA,age,0.0
+GPA,study_hours_per_day,11.230977034070907
+GPA,social_media_hours,2.5509707650611473
+GPA,netflix_hours,1.905783287241973
+GPA,attendance_percentage,1.1169024891733128
+GPA,sleep_hours,1.9932960817581584
+GPA,exercise_frequency,2.3544411173657362
+GPA,mental_health_rating,4.922589453535007
+GPA,gender,0.0
+GPA,part_time_job,0.0
+GPA,diet_quality,0.41062511268907026
+GPA,parental_education_level,0.25822504756439474
+GPA,internet_quality,0.0
+GPA,extracurricular_participation,0.0

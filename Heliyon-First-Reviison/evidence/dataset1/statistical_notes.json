@@ -1,0 +1,8 @@
+{
+  "comparison_family": "5 two-sided comparisons within Dataset 1; Holm correction within this family.",
+  "effect_size": "Absolute difference in macro-F1 (classification) or R2 (regression), reference minus baseline.",
+  "bootstrap": "Same sampled predictor-profile clusters for both models, retaining all their rows. Unstratified cluster percentile intervals; metrics remain row-weighted. Conditional on fitted models and observed profiles.",
+  "permutation_null": "Predictions of the two fixed models are exchangeable at the profile-cluster level under the null; every row in a cluster receives the same paired swap. Monte Carlo p=(extreme+1)/(B+1).",
+  "limitations": "Assumes exchangeable independent profile clusters, not verified independent participants. Cluster resampling changes uncertainty calculations, not point accuracy; it does not prevent train/test profile overlap or establish respondent independence. Intervals exclude training/model-selection uncertainty. Nonsignificance does not establish equivalence.",
+  "cross_dataset_testing": "If treating all datasets as a single confirmatory family, recompute Holm jointly from the raw p-values across the four CSV files."
+}

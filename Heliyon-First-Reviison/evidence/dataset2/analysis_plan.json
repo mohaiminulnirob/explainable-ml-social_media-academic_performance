@@ -1,0 +1,35 @@
+{
+  "primary_models": [
+    "Extra Trees",
+    "Random Forest",
+    "Gradient Boosting",
+    "Linear Regression",
+    "KNN"
+  ],
+  "all_models": [
+    "Decision Tree",
+    "Extra Trees",
+    "Random Forest",
+    "Gradient Boosting",
+    "AdaBoost",
+    "SVM",
+    "KNN",
+    "SGD",
+    "Linear Regression",
+    "MLP",
+    "ELM",
+    "XGBoost",
+    "LightGBM"
+  ],
+  "selection_metric": "r2",
+  "outer_scope": "Entire selection/tuning/ensemble procedure on the predefined shortlist.",
+  "broad_zoo_scope": "Supplementary internal-holdout comparisons; not all models receive nested validation.",
+  "rfe": "LogisticRegression for classification; LinearRegression for regression.",
+  "resampling": "Fold-local SMOTEN/SMOTENC/SMOTE according to data type, with small-class random oversampling fallback.",
+  "deep_scope": "Optional supplementary tabular pseudo-sequence baselines, excluded from primary selection.",
+  "primary_partition": "row",
+  "independence_assumption": "Row-based evaluation assumes records represent independent respondents. Identical answers alone neither establish nor rule out dependence. Disclose the observed repetition and the available provenance.",
+  "profile_sensitivity": "Optional grouped nested analysis on the same development rows, disabled by default. Tests unseen profiles; not a reviewer-mandated primary design. Previously obtained sensitivity results should remain available and be disclosed where relevant.",
+  "measurement_sensitivity": "Optional Dataset 3 exploratory BSMAS2-6 composite, disabled by default. Measurement discrepancy must still be disclosed; neither composite is verified as a validated scale.",
+  "statistical_unit": "Whole primary predictor-profile clusters are resampled/swapped; metric estimates remain row-weighted."
+}

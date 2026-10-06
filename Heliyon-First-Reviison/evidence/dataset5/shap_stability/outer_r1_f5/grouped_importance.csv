@@ -1,0 +1,15 @@
+feature,mean_abs_shap,selected
+age,0.0,False
+study_hours_per_day,10.977279595100027,True
+social_media_hours,2.48788195089442,True
+netflix_hours,2.1754873788442963,True
+attendance_percentage,1.182371918114341,True
+sleep_hours,2.0987108531235332,True
+exercise_frequency,2.1988748414531027,True
+mental_health_rating,4.869510102133442,True
+gender,0.0,False
+part_time_job,0.2762548427752422,True
+diet_quality,0.4375525940134756,True
+parental_education_level,0.25145834220084795,True
+internet_quality,0.0,False
+extracurricular_participation,0.0,False

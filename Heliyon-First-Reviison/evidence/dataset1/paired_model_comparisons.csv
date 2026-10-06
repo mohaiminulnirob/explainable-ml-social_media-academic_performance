@@ -1,0 +1,6 @@
+reference,baseline,metric,difference_reference_minus_baseline,paired_ci_low,paired_ci_high,two_sided_permutation_p,holm_p
+Stacking,Extra Trees,macro_f1,0.0,0.0,0.0,1.0,1.0
+Stacking,Random Forest,macro_f1,0.0,0.0,0.0,1.0,1.0
+Stacking,AdaBoost,macro_f1,0.3187005789834888,0.24248173508410675,0.3998633132699735,0.0001999600079984003,0.0009998000399920016
+Stacking,Logistic Regression,macro_f1,0.3504267230037036,0.27403555980413247,0.43354326288703254,0.0001999600079984003,0.0009998000399920016
+Stacking,KNN,macro_f1,-0.014598062926338917,-0.03920691884330893,0.0,0.4997000599880024,1.0

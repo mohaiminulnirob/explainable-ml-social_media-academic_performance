@@ -1,0 +1,9 @@
+model,inner_selection_score,parameters,seconds
+Extra Trees,0.926030663015957,"{'model__max_depth': None, 'model__max_features': 1.0, 'model__min_samples_leaf': 1, 'model__min_samples_split': 5, 'model__n_estimators': 200}",11.673093299999891
+Random Forest,0.9273851778434742,"{'model__max_depth': 10, 'model__max_features': 1.0, 'model__min_samples_leaf': 1, 'model__min_samples_split': 10, 'model__n_estimators': 200}",14.216648900001019
+AdaBoost,0.914631730805031,"{'model__learning_rate': 0.75, 'model__n_estimators': 200}",10.349075500002073
+Logistic Regression,0.8997737697950244,{'model__C': 3.0},1.4700668000004953
+KNN,0.9096080654932294,"{'model__n_neighbors': 3, 'model__p': 1, 'model__weights': 'distance'}",3.473353400004271
+Hard Voting,0.93158932134267,{},2.502338799997233
+Soft Voting,0.92175754339495,{},2.4966244000024744
+Stacking,0.909030588967355,{},9.699740500000189

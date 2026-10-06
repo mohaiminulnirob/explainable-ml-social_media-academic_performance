@@ -1,0 +1,73 @@
+class,feature,mean_abs_shap
+Not at all,AgeGroup,0.0064459799243601545
+Not at all,SocialMediaHours,0.0
+Not at all,UsageDuringStudy,0.0
+Not at all,Procrastination,0.011005023055640321
+Not at all,CheckingDuringStudy,0.018782121716774545
+Not at all,NotificationDisruption,0.0
+Not at all,Multitasking,0.009656365264219998
+Not at all,TimeLost,0.02361094503718495
+Not at all,StudyDelay,0.03995066168302341
+Not at all,UsageLimitation,0.016814065094024513
+Not at all,AcademicImpact,0.0
+Not at all,BreakFrequency,0.0
+Not at all,FocusReduction,0.0
+Not at all,CourseworkDistraction,0.02679455314478407
+Not at all,TimeManagementDifficulty,0.0
+Not at all,ProductivityWithoutSM,0.01646768058278441
+Not at all,Gender,0.022532337106423897
+Not at all,MostUsedPlatform,0.0
+Slightly,AgeGroup,0.01241081053321731
+Slightly,SocialMediaHours,0.0
+Slightly,UsageDuringStudy,0.0
+Slightly,Procrastination,0.0354361342357055
+Slightly,CheckingDuringStudy,0.04363628529208777
+Slightly,NotificationDisruption,0.0
+Slightly,Multitasking,0.031125632337167662
+Slightly,TimeLost,0.046231694608269445
+Slightly,StudyDelay,0.057447846168760024
+Slightly,UsageLimitation,0.041592740553511816
+Slightly,AcademicImpact,0.0
+Slightly,BreakFrequency,0.0
+Slightly,FocusReduction,0.0
+Slightly,CourseworkDistraction,0.048640735905456686
+Slightly,TimeManagementDifficulty,0.0
+Slightly,ProductivityWithoutSM,0.08188844289656698
+Slightly,Gender,0.018013333036608813
+Slightly,MostUsedPlatform,0.0
+Moderately,AgeGroup,0.01770988015076128
+Moderately,SocialMediaHours,0.0
+Moderately,UsageDuringStudy,0.0
+Moderately,Procrastination,0.04290982577347508
+Moderately,CheckingDuringStudy,0.03608773942902036
+Moderately,NotificationDisruption,0.0
+Moderately,Multitasking,0.025023726056237882
+Moderately,TimeLost,0.03739210610015445
+Moderately,StudyDelay,0.04222999153850814
+Moderately,UsageLimitation,0.03716642555563834
+Moderately,AcademicImpact,0.0
+Moderately,BreakFrequency,0.0
+Moderately,FocusReduction,0.0
+Moderately,CourseworkDistraction,0.05584916586170534
+Moderately,TimeManagementDifficulty,0.0
+Moderately,ProductivityWithoutSM,0.05109518292674509
+Moderately,Gender,0.029701718710598415
+Moderately,MostUsedPlatform,0.0
+Significantly,AgeGroup,0.017707951933329906
+Significantly,SocialMediaHours,0.0
+Significantly,UsageDuringStudy,0.0
+Significantly,Procrastination,0.03836368281225789
+Significantly,CheckingDuringStudy,0.03904360410388267
+Significantly,NotificationDisruption,0.0
+Significantly,Multitasking,0.02801615744962997
+Significantly,TimeLost,0.0390910245644212
+Significantly,StudyDelay,0.07661192130825738
+Significantly,UsageLimitation,0.028844942556743167
+Significantly,AcademicImpact,0.0
+Significantly,BreakFrequency,0.0
+Significantly,FocusReduction,0.0
+Significantly,CourseworkDistraction,0.06173556694379658
+Significantly,TimeManagementDifficulty,0.0
+Significantly,ProductivityWithoutSM,0.0441304490817154
+Significantly,Gender,0.020716924622523242
+Significantly,MostUsedPlatform,0.0

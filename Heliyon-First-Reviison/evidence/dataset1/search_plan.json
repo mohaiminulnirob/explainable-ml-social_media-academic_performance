@@ -1,0 +1,424 @@
+{
+  "revision": "consistent_candidate_union_v2",
+  "task": "classification",
+  "expanded_candidate_cap": 30,
+  "legacy_candidate_cap": 10,
+  "maximum_primary_candidates": 40,
+  "supplementary_iteration_cap": 10,
+  "parameter_spaces": {
+    "Decision Tree": {
+      "max_depth": [
+        3,
+        5,
+        10,
+        null
+      ],
+      "min_samples_leaf": [
+        1,
+        2,
+        5,
+        10
+      ]
+    },
+    "Extra Trees": {
+      "n_estimators": [
+        100,
+        200,
+        400
+      ],
+      "max_depth": [
+        null,
+        3,
+        5,
+        10,
+        20
+      ],
+      "min_samples_leaf": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "min_samples_split": [
+        2,
+        5,
+        10
+      ],
+      "max_features": [
+        "sqrt",
+        "log2",
+        0.5,
+        1.0
+      ]
+    },
+    "Random Forest": {
+      "n_estimators": [
+        100,
+        200,
+        400
+      ],
+      "max_depth": [
+        null,
+        3,
+        5,
+        10,
+        20
+      ],
+      "min_samples_leaf": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "min_samples_split": [
+        2,
+        5,
+        10
+      ],
+      "max_features": [
+        "sqrt",
+        "log2",
+        0.5,
+        1.0
+      ]
+    },
+    "Gradient Boosting": {
+      "n_estimators": [
+        50,
+        100
+      ],
+      "learning_rate": [
+        0.03,
+        0.1
+      ],
+      "max_depth": [
+        2,
+        3
+      ]
+    },
+    "AdaBoost": {
+      "n_estimators": [
+        50,
+        75,
+        100,
+        150,
+        200,
+        300
+      ],
+      "learning_rate": [
+        0.01,
+        0.02,
+        0.03,
+        0.05,
+        0.075,
+        0.1,
+        0.15,
+        0.2,
+        0.3,
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    "SVM": {
+      "C": [
+        0.1,
+        1,
+        10
+      ],
+      "kernel": [
+        "rbf",
+        "linear"
+      ]
+    },
+    "KNN": {
+      "n_neighbors": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        15,
+        21,
+        31
+      ],
+      "weights": [
+        "uniform",
+        "distance"
+      ],
+      "p": [
+        1,
+        2
+      ]
+    },
+    "SGD": {
+      "alpha": [
+        0.0001,
+        0.001,
+        0.01
+      ]
+    },
+    "Logistic Regression": {
+      "C": [
+        0.0001,
+        0.0003,
+        0.001,
+        0.003,
+        0.01,
+        0.03,
+        0.1,
+        0.3,
+        1.0,
+        3.0,
+        10.0,
+        30.0,
+        100.0
+      ]
+    },
+    "MLP": {
+      "hidden_layer_sizes": [
+        [
+          32
+        ],
+        [
+          64
+        ],
+        [
+          64,
+          32
+        ]
+      ],
+      "alpha": [
+        0.0001,
+        0.01
+      ]
+    },
+    "ELM": {
+      "n_hidden": [
+        50,
+        100,
+        200
+      ],
+      "alpha": [
+        0.1,
+        1.0,
+        10.0
+      ]
+    },
+    "XGBoost": {
+      "max_depth": [
+        2,
+        3,
+        5
+      ],
+      "learning_rate": [
+        0.03,
+        0.1
+      ],
+      "n_estimators": [
+        100,
+        200
+      ]
+    },
+    "LightGBM": {
+      "num_leaves": [
+        7,
+        15,
+        31
+      ],
+      "learning_rate": [
+        0.03,
+        0.1
+      ],
+      "n_estimators": [
+        100,
+        200
+      ]
+    }
+  },
+  "legacy_parameter_spaces": {
+    "Decision Tree": {
+      "max_depth": [
+        3,
+        5,
+        10,
+        null
+      ],
+      "min_samples_leaf": [
+        1,
+        2,
+        5,
+        10
+      ]
+    },
+    "Extra Trees": {
+      "n_estimators": [
+        100,
+        200
+      ],
+      "max_depth": [
+        null,
+        5,
+        10
+      ],
+      "min_samples_leaf": [
+        1,
+        2,
+        4
+      ]
+    },
+    "Random Forest": {
+      "n_estimators": [
+        100,
+        200
+      ],
+      "max_depth": [
+        null,
+        5,
+        10
+      ],
+      "min_samples_leaf": [
+        1,
+        2,
+        4
+      ]
+    },
+    "Gradient Boosting": {
+      "n_estimators": [
+        50,
+        100
+      ],
+      "learning_rate": [
+        0.03,
+        0.1
+      ],
+      "max_depth": [
+        2,
+        3
+      ]
+    },
+    "AdaBoost": {
+      "n_estimators": [
+        50,
+        100
+      ],
+      "learning_rate": [
+        0.03,
+        0.1,
+        0.5,
+        1.0
+      ]
+    },
+    "SVM": {
+      "C": [
+        0.1,
+        1,
+        10
+      ],
+      "kernel": [
+        "rbf",
+        "linear"
+      ]
+    },
+    "KNN": {
+      "n_neighbors": [
+        3,
+        5,
+        9,
+        13
+      ],
+      "weights": [
+        "uniform",
+        "distance"
+      ]
+    },
+    "SGD": {
+      "alpha": [
+        0.0001,
+        0.001,
+        0.01
+      ]
+    },
+    "Logistic Regression": {
+      "C": [
+        0.1,
+        1,
+        10
+      ]
+    },
+    "MLP": {
+      "hidden_layer_sizes": [
+        [
+          32
+        ],
+        [
+          64
+        ],
+        [
+          64,
+          32
+        ]
+      ],
+      "alpha": [
+        0.0001,
+        0.01
+      ]
+    },
+    "ELM": {
+      "n_hidden": [
+        50,
+        100,
+        200
+      ],
+      "alpha": [
+        0.1,
+        1.0,
+        10.0
+      ]
+    },
+    "XGBoost": {
+      "max_depth": [
+        2,
+        3,
+        5
+      ],
+      "learning_rate": [
+        0.03,
+        0.1
+      ],
+      "n_estimators": [
+        100,
+        200
+      ]
+    },
+    "LightGBM": {
+      "num_leaves": [
+        7,
+        15,
+        31
+      ],
+      "learning_rate": [
+        0.03,
+        0.1
+      ],
+      "n_estimators": [
+        100,
+        200
+      ]
+    }
+  },
+  "candidate_policy": "Union of seeded legacy candidates and seeded expanded candidates, deduplicated by effective model settings. All candidates are evaluated on identical inner folds; legacy candidates come first for ties. No saved winners or holdout scores are read.",
+  "primary_candidate_counts": {
+    "Extra Trees": 720,
+    "Random Forest": 720,
+    "AdaBoost": 72,
+    "Logistic Regression": 13,
+    "KNN": 36
+  },
+  "selection_metric": "macro_f1",
+  "selection_data": "Relevant inner training/validation folds only; no main holdout-based selection.",
+  "scope": "Expanded primary model hyperparameters only; pipeline, targets, feature scope, split seed and metric unchanged.",
+  "development_history": "This revision was specified after baseline results were inspected. It is iterative internal development, not a preregistered independent confirmation. Disclose both the baseline and this revision.",
+  "interpretation": "A wider search can improve or worsen nested and holdout results. Do not choose a version or seed by holdout accuracy."
+}

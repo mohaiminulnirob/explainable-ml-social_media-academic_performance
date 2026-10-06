@@ -1,0 +1,76 @@
+{
+  "winner": "AdaBoost",
+  "best_single": "AdaBoost",
+  "best_ensemble": "Hard Voting",
+  "selection": [
+    {
+      "model": "Extra Trees",
+      "inner_selection_score": 0.653681303546077,
+      "parameters": {
+        "model__max_depth": 10,
+        "model__max_features": 1.0,
+        "model__min_samples_leaf": 4,
+        "model__min_samples_split": 5,
+        "model__n_estimators": 100
+      },
+      "seconds": 20.72718039999745
+    },
+    {
+      "model": "Random Forest",
+      "inner_selection_score": 0.6631105508184616,
+      "parameters": {
+        "model__max_depth": 10,
+        "model__max_features": 1.0,
+        "model__min_samples_leaf": 1,
+        "model__min_samples_split": 5,
+        "model__n_estimators": 100
+      },
+      "seconds": 23.184395199998107
+    },
+    {
+      "model": "AdaBoost",
+      "inner_selection_score": 0.673514059264498,
+      "parameters": {
+        "model__learning_rate": 0.1,
+        "model__n_estimators": 150
+      },
+      "seconds": 17.349237899994478
+    },
+    {
+      "model": "Logistic Regression",
+      "inner_selection_score": 0.6354291509549014,
+      "parameters": {
+        "model__C": 0.001
+      },
+      "seconds": 4.020922999996401
+    },
+    {
+      "model": "KNN",
+      "inner_selection_score": 0.6297404139574208,
+      "parameters": {
+        "model__n_neighbors": 1,
+        "model__p": 1,
+        "model__weights": "distance"
+      },
+      "seconds": 10.318265000001702
+    },
+    {
+      "model": "Hard Voting",
+      "inner_selection_score": 0.6531960256098187,
+      "parameters": {},
+      "seconds": 3.826069600007031
+    },
+    {
+      "model": "Soft Voting",
+      "inner_selection_score": 0.6299423702096822,
+      "parameters": {},
+      "seconds": 3.8086258999974234
+    },
+    {
+      "model": "Stacking",
+      "inner_selection_score": 0.6098849712751423,
+      "parameters": {},
+      "seconds": 14.099608199998329
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+class,feature,mean_abs_shap
+Low AP score,Gender,0.0
+Low AP score,Age,0.0
+Low AP score,Residence,0.0
+Low AP score,3. Studying in,0.009096174478695889
+Low AP score,2. Marital status,0.0
+Low AP score,Faculty,0.0007228953025382657
+Low AP score,Year,0.0
+Low AP score,CGPA,0.005091455806652893
+Low AP score,Success,0.001000567069616594
+Low AP score,Ex_CA,0.0007842271453386394
+Low AP score,PHQ_Total,0.011715001427539985
+Low AP score,BSMAS_Total,0.011685831713714368
+Medium AP score,Gender,0.0
+Medium AP score,Age,0.0
+Medium AP score,Residence,0.0
+Medium AP score,3. Studying in,0.006042468567072647
+Medium AP score,2. Marital status,0.0
+Medium AP score,Faculty,0.0035992554065491645
+Medium AP score,Year,0.0
+Medium AP score,CGPA,0.007386491732778446
+Medium AP score,Success,0.0017074578080477673
+Medium AP score,Ex_CA,0.0007080940756827564
+Medium AP score,PHQ_Total,0.017575981522342545
+Medium AP score,BSMAS_Total,0.012513857525556053
+High AP score,Gender,0.0
+High AP score,Age,0.0
+High AP score,Residence,0.0
+High AP score,3. Studying in,0.015138643045768474
+High AP score,2. Marital status,0.0
+High AP score,Faculty,0.004322150709087444
+High AP score,Year,0.0
+High AP score,CGPA,0.012477947539431317
+High AP score,Success,0.0013430796111563103
+High AP score,Ex_CA,0.0014923212210214253
+High AP score,PHQ_Total,0.029010196638646853
+High AP score,BSMAS_Total,0.024199689239270454

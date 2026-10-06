@@ -1,0 +1,26 @@
+feature,mean_abs_shap,selected,split,model,rank
+Time,0.14797168831637322,True,outer_r1_f1,Gradient Boosting,3.0
+Platforms,0.13095758879803326,True,outer_r1_f1,Gradient Boosting,4.0
+Friends,0.0965129124716308,True,outer_r1_f1,Gradient Boosting,5.0
+Groups,0.17345641488048455,True,outer_r1_f1,Gradient Boosting,1.0
+Notifications,0.15256731165235302,True,outer_r1_f1,Gradient Boosting,2.0
+Time,0.1161382308728579,True,outer_r1_f3,Random Forest,3.0
+Platforms,0.10123312828983959,True,outer_r1_f3,Random Forest,4.0
+Friends,0.08057718826025116,True,outer_r1_f3,Random Forest,5.0
+Groups,0.12934753985593325,True,outer_r1_f3,Random Forest,2.0
+Notifications,0.20043818344697314,True,outer_r1_f3,Random Forest,1.0
+Time,0.16308637127077452,True,outer_r1_f5,KNN,2.0
+Platforms,0.11778910594311141,True,outer_r1_f5,KNN,3.0
+Friends,0.08923641950871117,True,outer_r1_f5,KNN,5.0
+Groups,0.10441844589028954,True,outer_r1_f5,KNN,4.0
+Notifications,0.18127962658856492,True,outer_r1_f5,KNN,1.0
+Time,0.18333003140840504,True,outer_r2_f2,KNN,1.0
+Platforms,0.10809499533868046,True,outer_r2_f2,KNN,5.0
+Friends,0.11525146717554816,True,outer_r2_f2,KNN,3.0
+Groups,0.1131039429534787,True,outer_r2_f2,KNN,4.0
+Notifications,0.14626441258436382,True,outer_r2_f2,KNN,2.0
+Time,0.14695917179612775,True,outer_r2_f5,KNN,1.0
+Platforms,0.11681331653660984,True,outer_r2_f5,KNN,3.0
+Friends,0.0931007093799282,True,outer_r2_f5,KNN,5.0
+Groups,0.10740618592375432,True,outer_r2_f5,KNN,4.0
+Notifications,0.14337284326573094,True,outer_r2_f5,KNN,2.0

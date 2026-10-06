@@ -1,0 +1,15 @@
+class,feature,mean_abs_shap
+Not affected (No),Age,0.03706297455018267
+Not affected (No),Avg_Daily_Usage_Hours,0.16931448718972525
+Not affected (No),Sleep_Hours_Per_Night,0.1279286180868386
+Not affected (No),Gender,0.0
+Not affected (No),Academic_Level,0.05573820293703261
+Not affected (No),Most_Used_Platform,0.11319300873030771
+Not affected (No),Relationship_Status,0.06435392333655325
+Affected (Yes),Age,0.03706297509451927
+Affected (Yes),Avg_Daily_Usage_Hours,0.16931448589566753
+Affected (Yes),Sleep_Hours_Per_Night,0.1279286144568268
+Affected (Yes),Gender,0.0
+Affected (Yes),Academic_Level,0.05573820296785966
+Affected (Yes),Most_Used_Platform,0.11319300729032535
+Affected (Yes),Relationship_Status,0.06435392262499812

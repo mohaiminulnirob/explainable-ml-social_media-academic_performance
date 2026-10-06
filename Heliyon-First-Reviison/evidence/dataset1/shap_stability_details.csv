@@ -1,0 +1,91 @@
+feature,mean_abs_shap,selected,split,model,rank
+AgeGroup,0.025548311257146437,True,outer_r1_f1,KNN,9.0
+SocialMediaHours,0.0,False,outer_r1_f1,KNN,14.5
+UsageDuringStudy,0.0,False,outer_r1_f1,KNN,14.5
+Procrastination,0.04765209671117085,True,outer_r1_f1,KNN,4.0
+CheckingDuringStudy,0.043565512510472915,True,outer_r1_f1,KNN,5.0
+NotificationDisruption,0.0,False,outer_r1_f1,KNN,14.5
+Multitasking,0.039240879984637766,True,outer_r1_f1,KNN,8.0
+TimeLost,0.04343445383722165,True,outer_r1_f1,KNN,6.0
+StudyDelay,0.04766127204940254,True,outer_r1_f1,KNN,3.0
+UsageLimitation,0.05710852952601671,True,outer_r1_f1,KNN,1.0
+AcademicImpact,0.0,False,outer_r1_f1,KNN,14.5
+BreakFrequency,0.0,False,outer_r1_f1,KNN,14.5
+FocusReduction,0.0,False,outer_r1_f1,KNN,14.5
+CourseworkDistraction,0.05488329384395899,True,outer_r1_f1,KNN,2.0
+TimeManagementDifficulty,0.0,False,outer_r1_f1,KNN,14.5
+ProductivityWithoutSM,0.0,False,outer_r1_f1,KNN,14.5
+Gender,0.04168422439204647,True,outer_r1_f1,KNN,7.0
+MostUsedPlatform,0.023037349042695686,True,outer_r1_f1,KNN,10.0
+AgeGroup,0.0,False,outer_r1_f3,Random Forest,14.5
+SocialMediaHours,0.0,False,outer_r1_f3,Random Forest,14.5
+UsageDuringStudy,0.0,False,outer_r1_f3,Random Forest,14.5
+Procrastination,0.026895405381238312,True,outer_r1_f3,Random Forest,9.0
+CheckingDuringStudy,0.028271257600811363,True,outer_r1_f3,Random Forest,8.0
+NotificationDisruption,0.0,False,outer_r1_f3,Random Forest,14.5
+Multitasking,0.0,False,outer_r1_f3,Random Forest,14.5
+TimeLost,0.03825321472579686,True,outer_r1_f3,Random Forest,7.0
+StudyDelay,0.04911580607888308,True,outer_r1_f3,Random Forest,2.0
+UsageLimitation,0.03955676372448761,True,outer_r1_f3,Random Forest,6.0
+AcademicImpact,0.0,False,outer_r1_f3,Random Forest,14.5
+BreakFrequency,0.04683722068176292,True,outer_r1_f3,Random Forest,3.0
+FocusReduction,0.046352964066756736,True,outer_r1_f3,Random Forest,4.0
+CourseworkDistraction,0.05927260641931269,True,outer_r1_f3,Random Forest,1.0
+TimeManagementDifficulty,0.04319132961402331,True,outer_r1_f3,Random Forest,5.0
+ProductivityWithoutSM,0.0,False,outer_r1_f3,Random Forest,14.5
+Gender,0.0,False,outer_r1_f3,Random Forest,14.5
+MostUsedPlatform,0.007320934641686605,True,outer_r1_f3,Random Forest,10.0
+AgeGroup,0.032585279656194635,True,outer_r1_f5,KNN,10.0
+SocialMediaHours,0.0,False,outer_r1_f5,KNN,14.5
+UsageDuringStudy,0.0,False,outer_r1_f5,KNN,14.5
+Procrastination,0.054602040669864786,True,outer_r1_f5,KNN,3.0
+CheckingDuringStudy,0.03619658255093583,True,outer_r1_f5,KNN,9.0
+NotificationDisruption,0.044644910605039057,True,outer_r1_f5,KNN,6.0
+Multitasking,0.03746533850379522,True,outer_r1_f5,KNN,8.0
+TimeLost,0.0,False,outer_r1_f5,KNN,14.5
+StudyDelay,0.04296236981281476,True,outer_r1_f5,KNN,7.0
+UsageLimitation,0.0,False,outer_r1_f5,KNN,14.5
+AcademicImpact,0.0,False,outer_r1_f5,KNN,14.5
+BreakFrequency,0.04761690652584986,True,outer_r1_f5,KNN,5.0
+FocusReduction,0.0,False,outer_r1_f5,KNN,14.5
+CourseworkDistraction,0.05542739936787801,True,outer_r1_f5,KNN,2.0
+TimeManagementDifficulty,0.0,False,outer_r1_f5,KNN,14.5
+ProductivityWithoutSM,0.057497882042212435,True,outer_r1_f5,KNN,1.0
+Gender,0.05076262790718232,True,outer_r1_f5,KNN,4.0
+MostUsedPlatform,0.0,False,outer_r1_f5,KNN,14.5
+AgeGroup,0.0,False,outer_r2_f2,KNN,14.5
+SocialMediaHours,0.0,False,outer_r2_f2,KNN,14.5
+UsageDuringStudy,0.0,False,outer_r2_f2,KNN,14.5
+Procrastination,0.0430798670995255,True,outer_r2_f2,KNN,5.0
+CheckingDuringStudy,0.041340359084401326,True,outer_r2_f2,KNN,7.0
+NotificationDisruption,0.0,False,outer_r2_f2,KNN,14.5
+Multitasking,0.0,False,outer_r2_f2,KNN,14.5
+TimeLost,0.04150125229263868,True,outer_r2_f2,KNN,6.0
+StudyDelay,0.03768246845817077,True,outer_r2_f2,KNN,9.0
+UsageLimitation,0.045296053140014725,True,outer_r2_f2,KNN,4.0
+AcademicImpact,0.0,False,outer_r2_f2,KNN,14.5
+BreakFrequency,0.0501453786168952,True,outer_r2_f2,KNN,2.0
+FocusReduction,0.0,False,outer_r2_f2,KNN,14.5
+CourseworkDistraction,0.05855207103717181,True,outer_r2_f2,KNN,1.0
+TimeManagementDifficulty,0.0,False,outer_r2_f2,KNN,14.5
+ProductivityWithoutSM,0.047680620598824414,True,outer_r2_f2,KNN,3.0
+Gender,0.04063966906181918,True,outer_r2_f2,KNN,8.0
+MostUsedPlatform,0.010034045982443746,True,outer_r2_f2,KNN,10.0
+AgeGroup,0.013568655635417166,True,outer_r2_f5,Extra Trees,10.0
+SocialMediaHours,0.0,False,outer_r2_f5,Extra Trees,14.5
+UsageDuringStudy,0.0,False,outer_r2_f5,Extra Trees,14.5
+Procrastination,0.031928666469269666,True,outer_r2_f5,Extra Trees,6.0
+CheckingDuringStudy,0.034387437635441366,True,outer_r2_f5,Extra Trees,5.0
+NotificationDisruption,0.0,False,outer_r2_f5,Extra Trees,14.5
+Multitasking,0.023455470276813883,True,outer_r2_f5,Extra Trees,8.0
+TimeLost,0.0365814425775075,True,outer_r2_f5,Extra Trees,4.0
+StudyDelay,0.05406010517463727,True,outer_r2_f5,Extra Trees,1.0
+UsageLimitation,0.031104543439979464,True,outer_r2_f5,Extra Trees,7.0
+AcademicImpact,0.0,False,outer_r2_f5,Extra Trees,14.5
+BreakFrequency,0.0,False,outer_r2_f5,Extra Trees,14.5
+FocusReduction,0.0,False,outer_r2_f5,Extra Trees,14.5
+CourseworkDistraction,0.04825500546393569,True,outer_r2_f5,Extra Trees,3.0
+TimeManagementDifficulty,0.0,False,outer_r2_f5,Extra Trees,14.5
+ProductivityWithoutSM,0.04839543887195294,True,outer_r2_f5,Extra Trees,2.0
+Gender,0.02274107836903858,True,outer_r2_f5,Extra Trees,9.0
+MostUsedPlatform,0.0,False,outer_r2_f5,Extra Trees,14.5

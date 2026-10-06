@@ -1,0 +1,61 @@
+feature,mean_abs_shap,selected,split,model,rank
+Gender,0.0,False,outer_r1_f1,Random Forest,10.0
+Age,0.01867183542183533,True,outer_r1_f1,Random Forest,4.0
+Residence,0.0,False,outer_r1_f1,Random Forest,10.0
+3. Studying in,0.0,False,outer_r1_f1,Random Forest,10.0
+2. Marital status,0.0,False,outer_r1_f1,Random Forest,10.0
+Faculty,0.01506979720911625,True,outer_r1_f1,Random Forest,5.0
+Year,0.0,False,outer_r1_f1,Random Forest,10.0
+CGPA,0.05216280525589471,True,outer_r1_f1,Random Forest,3.0
+Success,0.0096753436340705,True,outer_r1_f1,Random Forest,6.0
+Ex_CA,0.008652380940509257,True,outer_r1_f1,Random Forest,7.0
+PHQ_Total,0.11615119657030684,True,outer_r1_f1,Random Forest,1.0
+BSMAS_Total,0.10772753047429987,True,outer_r1_f1,Random Forest,2.0
+Gender,0.0,False,outer_r1_f3,Random Forest,10.5
+Age,0.0,False,outer_r1_f3,Random Forest,10.5
+Residence,0.006410205669881804,True,outer_r1_f3,Random Forest,7.0
+3. Studying in,0.02028288726727676,True,outer_r1_f3,Random Forest,5.0
+2. Marital status,0.0,False,outer_r1_f3,Random Forest,10.5
+Faculty,0.02930388106702695,True,outer_r1_f3,Random Forest,4.0
+Year,0.0,False,outer_r1_f3,Random Forest,10.5
+CGPA,0.04369222567714857,True,outer_r1_f3,Random Forest,3.0
+Success,0.0013123283053096053,True,outer_r1_f3,Random Forest,8.0
+Ex_CA,0.020109021728801194,True,outer_r1_f3,Random Forest,6.0
+PHQ_Total,0.15653328273171785,True,outer_r1_f3,Random Forest,1.0
+BSMAS_Total,0.11643630570118721,True,outer_r1_f3,Random Forest,2.0
+Gender,0.0,False,outer_r1_f5,AdaBoost,10.5
+Age,2.0412777500944412e-05,True,outer_r1_f5,AdaBoost,7.0
+Residence,0.0,False,outer_r1_f5,AdaBoost,10.5
+3. Studying in,0.011366623598018738,True,outer_r1_f5,AdaBoost,3.0
+2. Marital status,0.0,False,outer_r1_f5,AdaBoost,10.5
+Faculty,1.907497394866934e-05,True,outer_r1_f5,AdaBoost,8.0
+Year,0.003486776799428239,True,outer_r1_f5,AdaBoost,4.0
+CGPA,0.0,False,outer_r1_f5,AdaBoost,10.5
+Success,0.002990849446056563,True,outer_r1_f5,AdaBoost,5.0
+Ex_CA,2.228819669394264e-05,True,outer_r1_f5,AdaBoost,6.0
+PHQ_Total,0.027942975335647866,True,outer_r1_f5,AdaBoost,1.0
+BSMAS_Total,0.011511598917953182,True,outer_r1_f5,AdaBoost,2.0
+Gender,0.0,False,outer_r2_f2,AdaBoost,10.0
+Age,0.0,False,outer_r2_f2,AdaBoost,10.0
+Residence,0.0,False,outer_r2_f2,AdaBoost,10.0
+3. Studying in,0.010092428697179004,True,outer_r2_f2,AdaBoost,3.0
+2. Marital status,0.0,False,outer_r2_f2,AdaBoost,10.0
+Faculty,0.0028814338060582914,True,outer_r2_f2,AdaBoost,5.0
+Year,0.0,False,outer_r2_f2,AdaBoost,10.0
+CGPA,0.00831863169295422,True,outer_r2_f2,AdaBoost,4.0
+Success,0.0013503681629402234,True,outer_r2_f2,AdaBoost,6.0
+Ex_CA,0.000994880814014274,True,outer_r2_f2,AdaBoost,7.0
+PHQ_Total,0.019433726529509796,True,outer_r2_f2,AdaBoost,1.0
+BSMAS_Total,0.01613312615951363,True,outer_r2_f2,AdaBoost,2.0
+Gender,0.0,False,outer_r2_f5,Random Forest,10.5
+Age,0.02011701917512253,True,outer_r2_f5,Random Forest,6.0
+Residence,0.0,False,outer_r2_f5,Random Forest,10.5
+3. Studying in,0.012944733576198117,True,outer_r2_f5,Random Forest,8.0
+2. Marital status,0.0,False,outer_r2_f5,Random Forest,10.5
+Faculty,0.017351159728360096,True,outer_r2_f5,Random Forest,7.0
+Year,0.0,False,outer_r2_f5,Random Forest,10.5
+CGPA,0.026452261266117317,True,outer_r2_f5,Random Forest,5.0
+Success,0.031224796706262017,True,outer_r2_f5,Random Forest,4.0
+Ex_CA,0.03599929959093432,True,outer_r2_f5,Random Forest,3.0
+PHQ_Total,0.13737669336076272,True,outer_r2_f5,Random Forest,1.0
+BSMAS_Total,0.13230187957758774,True,outer_r2_f5,Random Forest,2.0

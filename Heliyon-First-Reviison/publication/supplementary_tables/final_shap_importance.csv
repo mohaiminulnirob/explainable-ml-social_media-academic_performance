@@ -1,0 +1,43 @@
+dataset,model,feature,mean_abs_shap,selected
+1,KNN,UsageLimitation,0.0545878748542466,True
+1,KNN,CourseworkDistraction,0.0524099359436297,True
+1,KNN,Multitasking,0.0500691766949029,True
+1,KNN,ProductivityWithoutSM,0.0491247419428327,True
+1,KNN,Procrastination,0.0441377292561878,True
+1,KNN,Gender,0.0428499303284053,True
+1,KNN,TimeLost,0.0394933863699196,True
+1,KNN,CheckingDuringStudy,0.0392616067864907,True
+1,KNN,StudyDelay,0.0370862702350192,True
+1,KNN,MostUsedPlatform,0.0180059830797164,True
+1,KNN,SocialMediaHours,0.0,False
+1,KNN,AgeGroup,0.0,False
+1,KNN,UsageDuringStudy,0.0,False
+1,KNN,NotificationDisruption,0.0,False
+1,KNN,FocusReduction,0.0,False
+1,KNN,BreakFrequency,0.0,False
+1,KNN,AcademicImpact,0.0,False
+1,KNN,TimeManagementDifficulty,0.0,False
+2,KNN,Time,0.1487464222743714,True
+2,KNN,Groups,0.1246343547275858,True
+2,KNN,Platforms,0.1156222070962189,True
+2,KNN,Notifications,0.1045608981059832,True
+2,KNN,Friends,0.0759833056414183,True
+3,AdaBoost,BSMAS_Total,0.0265406092758375,True
+3,AdaBoost,PHQ_Total,0.0216747451724319,True
+3,AdaBoost,Ex_CA,0.0043155801052723,True
+3,AdaBoost,CGPA,0.0025469286697908,True
+3,AdaBoost,Faculty,0.0007057860264403,True
+3,AdaBoost,Success,3.904641646290753e-05,True
+3,AdaBoost,Residence,2.468258477332936e-05,True
+3,AdaBoost,Gender,0.0,False
+3,AdaBoost,3. Studying in,0.0,False
+3,AdaBoost,Age,0.0,False
+3,AdaBoost,Year,0.0,False
+3,AdaBoost,2. Marital status,0.0,False
+4,Random Forest,Sleep_Hours_Per_Night,0.1749125111242851,True
+4,Random Forest,Avg_Daily_Usage_Hours,0.1488662311328346,True
+4,Random Forest,Most_Used_Platform,0.0882448168832874,True
+4,Random Forest,Relationship_Status,0.0443831735415291,True
+4,Random Forest,Academic_Level,0.0313906252228415,True
+4,Random Forest,Age,0.026791721078066,True
+4,Random Forest,Gender,0.0,False

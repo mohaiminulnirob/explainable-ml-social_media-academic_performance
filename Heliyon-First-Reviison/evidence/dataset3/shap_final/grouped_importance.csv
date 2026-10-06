@@ -1,0 +1,13 @@
+feature,mean_abs_shap,selected
+Gender,0.0,False
+Age,0.0,False
+Residence,2.468258477332936e-05,True
+3. Studying in,0.0,False
+2. Marital status,0.0,False
+Faculty,0.000705786026440399,True
+Year,0.0,False
+CGPA,0.00254692866979085,True
+Success,3.904641646290753e-05,True
+Ex_CA,0.004315580105272365,True
+PHQ_Total,0.021674745172431953,True
+BSMAS_Total,0.02654060927583758,True

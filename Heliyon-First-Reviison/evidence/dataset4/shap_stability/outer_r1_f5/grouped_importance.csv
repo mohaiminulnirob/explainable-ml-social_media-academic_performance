@@ -1,0 +1,8 @@
+feature,mean_abs_shap,selected
+Age,0.03716112753851344,True
+Avg_Daily_Usage_Hours,0.13863811463089407,True
+Sleep_Hours_Per_Night,0.14627149615717802,True
+Gender,0.0,False
+Academic_Level,0.06582901729676643,True
+Most_Used_Platform,0.08602181482172497,True
+Relationship_Status,0.06000454958279882,True

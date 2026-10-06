@@ -1,0 +1,6 @@
+{
+  "timestamp_utc": "2026-10-05T15:32:30.493012+00:00",
+  "change": "Dataset adapter allowlist extended to include 5. No analysis settings changed.",
+  "notebook_sha256": "48efc82bbadfd192bde0a784c5568e6917fadc731647975bb03c03b215ff3988",
+  "reported_execution_status": "User encountered guard error before data loading/model fitting."
+}

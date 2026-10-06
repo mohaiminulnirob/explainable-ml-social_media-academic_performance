@@ -1,0 +1,7 @@
+class,mean_probability,fraction_positive
+Low AP score,0.0,0.12121212121212122
+Low AP score,1.0,0.5
+Medium AP score,0.0,0.20689655172413793
+Medium AP score,1.0,0.7446808510638298
+High AP score,0.0,0.07017543859649122
+High AP score,1.0,0.9473684210526315
